@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOK TABLE</title>
+     <link rel="stylesheet" href="EXP_01_BookStore.css">
+</head>
+<body>
+    <h1>BOOKS Table</h1>
+
+<table>
+
+<tr>
+    <th>Product Code</th>
+    <th>Product Name</th>
+    <th>Price</th>
+    <th>Purchase</th>
+    <th>Quantity</th>
+</tr>
+<tr>
+    <td>600</td>
+    <td>sneha</td>
+    <td class="price">1600</td>
+    <td><input type="checkbox" class="buy"></td>
+    <td><input type="number" class="qty"></td>
+</tr>
+    <td>601</td>
+    <td>adam and eve</td>
+    <td class="price">1200</td>
+    <td><input type="checkbox" class="buy"></td>
+    <td><input type="number" class="qty"></td>
+</tr>
+
+<tr>
+    <td>602</td>
+    <td>spider man</td>
+    <td class="price">1800</td>
+    <td><input type="checkbox" class="buy"></td>
+    <td><input type="number" class="qty"></td>
+</tr>
+
+<tr>
+    <td>603</td>
+    <td>Black beuty</td>
+    <td class="price">650</td>
+    <td><input type="checkbox" class="buy"></td>
+    <td><input type="number" class="qty"></td>
+</tr>
+
+</table>
+
+<button onclick="showBill()">Show My Bill</button>
+<button onclick="resetPage()">RESET</button>
+
+<p id="bill"></p> 
+<script src="EXP_01_BookStore.js"></script>
+</body>
+</html>
