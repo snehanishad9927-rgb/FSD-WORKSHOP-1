@@ -46,7 +46,7 @@ db.orders.insertMany([
     {
 
         orderId: "ORD002",
-        user: "Jane Smith",
+        user: "Sneha",
         products: [
             { name: "Gaming Laptop", quantity: 1, price: 85999 }
         ],
