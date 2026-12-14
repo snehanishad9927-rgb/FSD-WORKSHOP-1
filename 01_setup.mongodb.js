@@ -1,10 +1,10 @@
 use('ecommerce');
 db.dropDatabase();
+
 db.products.insertMany([
     {
         name: "Wireless Mouse",
         price: 799,
-// coonecrt
         category: "Electronics",
         stock: 120,
         ratings: 4.5,
